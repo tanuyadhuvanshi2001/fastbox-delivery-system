@@ -1,0 +1,121 @@
+{
+    "summary": {
+        "packages_delivered": [
+            "P1",
+            "P4",
+            "P2",
+            "P5",
+            "P3"
+        ],
+        "total_packages": 5,
+        "total_distance": 214.56,
+        "efficiency": 42.91,
+        "best_agent": "A1"
+    },
+    "agents": {
+        "A1": {
+            "packages_delivered": [
+                "P1",
+                "P4"
+            ],
+            "packages_count": 2,
+            "total_distance": 121.21,
+            "detailed_log": [
+                {
+                    "package_id": "P1",
+                    "from_position": [
+                        5,
+                        5
+                    ],
+                    "warehouse": "W1",
+                    "destination": [
+                        30,
+                        40
+                    ],
+                    "leg1_distance": 7.07,
+                    "leg2_distance": 50.0,
+                    "trip_distance": 57.07
+                },
+                {
+                    "package_id": "P4",
+                    "from_position": [
+                        30,
+                        40
+                    ],
+                    "warehouse": "W1",
+                    "destination": [
+                        10,
+                        10
+                    ],
+                    "leg1_distance": 50.0,
+                    "leg2_distance": 14.14,
+                    "trip_distance": 64.14
+                }
+            ]
+        },
+        "A2": {
+            "packages_delivered": [
+                "P2",
+                "P5"
+            ],
+            "packages_count": 2,
+            "total_distance": 79.21,
+            "detailed_log": [
+                {
+                    "package_id": "P2",
+                    "from_position": [
+                        60,
+                        60
+                    ],
+                    "warehouse": "W2",
+                    "destination": [
+                        70,
+                        90
+                    ],
+                    "leg1_distance": 18.03,
+                    "leg2_distance": 25.0,
+                    "trip_distance": 43.03
+                },
+                {
+                    "package_id": "P5",
+                    "from_position": [
+                        70,
+                        90
+                    ],
+                    "warehouse": "W2",
+                    "destination": [
+                        40,
+                        80
+                    ],
+                    "leg1_distance": 25.0,
+                    "leg2_distance": 11.18,
+                    "trip_distance": 36.18
+                }
+            ]
+        },
+        "A3": {
+            "packages_delivered": [
+                "P3"
+            ],
+            "packages_count": 1,
+            "total_distance": 14.14,
+            "detailed_log": [
+                {
+                    "package_id": "P3",
+                    "from_position": [
+                        95,
+                        30
+                    ],
+                    "warehouse": "W3",
+                    "destination": [
+                        105,
+                        20
+                    ],
+                    "leg1_distance": 7.07,
+                    "leg2_distance": 7.07,
+                    "trip_distance": 14.14
+                }
+            ]
+        }
+    }
+}

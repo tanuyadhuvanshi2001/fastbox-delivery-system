@@ -1,0 +1,2 @@
+package_id,from_x,from_y,warehouse,dest_x,dest_y,leg1_distance,leg2_distance,trip_distance,delay_minutes,status
+P3,95,30,W3,105,20,7.07,7.07,14.14,10,delivered_on_time
